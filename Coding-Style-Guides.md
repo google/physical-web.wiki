@@ -13,6 +13,6 @@ iOS / Objective-C
 
 - Properties accessors should be called via dot syntax whenever convenient. This allows the compiler to throw errors if a property is not found and reduces verbosity. Shorter statements are especially important to adhere to the 80-character line limit.
 
-    cell.textField.text = @"sample text";      // Good
-    [[cell textField] setText:@"sample text"]; // Bad, less readable
+        cell.textField.text = @"sample text";      // Good
+        [[cell textField] setText:@"sample text"]; // Bad, less readable
 
