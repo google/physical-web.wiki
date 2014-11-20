@@ -4,7 +4,7 @@ iOS / Objective-C
 -----------------
 [Read Google's Objective-C Style Guide first.](http://google-styleguide.googlecode.com/svn/trunk/objcguide.xml)
 
-- Constants should be declared as `#define` macros instead of `static const` variables.
+- In order to maintain consistency, constants should be declared as `#define` macros instead of `static const` variables.
 
         #define NIL_OPTIONS 0
 
