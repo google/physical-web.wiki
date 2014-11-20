@@ -1,6 +1,7 @@
 For the vast majority of the codebase, collaborators should adhere to [Google's style guides](http://google-styleguide.googlecode.com/svn/trunk/), but all project-specific style and details not listed in Google's guides should be listed here. Please edit this document and add additional sections as necessary.
 
-#iOS / Objective-C
+iOS / Objective-C
+-----------------
 [Read Google's Objective-C Style Guide first.](http://google-styleguide.googlecode.com/svn/trunk/objcguide.xml)
 - Constants should be declared as `static const` variables instead of `#define` macros. This allows the compiler to check for type safety and safeguards against poorly-named macros. Adhere to the Objective-C naming convention for constants used by Apple in order to maintain consistency with constants in our codebase and Apple's system libraries. Example:
 
