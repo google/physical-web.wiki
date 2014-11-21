@@ -1,4 +1,4 @@
-For the vast majority of the codebase, collaborators should adhere to [Google's style guides](http://google-styleguide.googlecode.com/svn/trunk/), but all project-specific style and details not listed in Google's guides should be listed here. Please edit this document and add additional sections as necessary.
+For the vast majority of the codebase, collaborators should adhere to [Google's style guides](http://google-styleguide.googlecode.com/), but all project-specific style and details not listed in Google's guides should be listed here. Please edit this document and add additional sections as necessary.
 
 iOS / Objective-C
 -----------------
@@ -14,3 +14,10 @@ iOS / Objective-C
 
         [[cell textField] setText:@"sample text"]; 
 
+Android / Java
+--------------
+[Read Google's Java Style Guide First.](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html)
+
+Web Service / Python
+--------------------
+[Read Google's Python Style Guide First.](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
