@@ -16,7 +16,7 @@ iOS / Objective-C
 
 Android / Java
 --------------
-[Read Google's Java Style Guide First.](http://google-styleguide.googlecode.com/svn/trunk/javaguide.html)
+[Read Google's Java Style Guide First.](https://google.github.io/styleguide/javaguide.html)
 
 Web Service / Python
 --------------------
