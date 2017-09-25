@@ -1,4 +1,4 @@
-You could create a bug report, by following these instructions:
+To create a Nearby bug report:
 
 1. Enable [Developer Mode](https://developer.android.com/studio/run/device.html#developer-device-options) for the Android Device.
 2. Turn on "debug mode" for Nearby (Settings > Google > Nearby > Gear icon > "Include debug results")
